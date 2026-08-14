@@ -1,15 +1,13 @@
-const eslint = require('@eslint/js');
+import eslint from '@eslint/js';
+import globals from 'globals';
 
-module.exports = [
+export default [
   eslint.configs.recommended,
   {
     languageOptions: {
       ecmaVersion: 'latest',
-      sourceType: 'commonjs',
-      globals: {
-        process: 'readonly',
-        console: 'readonly',
-      },
+      sourceType: 'module',
+      globals: globals.node,
     },
     rules: {
       'no-unused-vars': 'warn',
