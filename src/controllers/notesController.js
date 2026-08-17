@@ -36,12 +36,11 @@ export const deleteNote = async (req, res) => {
 
   res.status(200).json(note);
 };
-
 export const updateNote = async (req, res) => {
   const { noteId } = req.params;
 
   const note = await Note.findByIdAndUpdate(noteId, req.body, {
-    new: true,
+    returnDocument: 'after',
     runValidators: true,
   });
 
