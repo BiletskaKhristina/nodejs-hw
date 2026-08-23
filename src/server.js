@@ -21,9 +21,8 @@ app.use(cors());
 
 app.use(notesRouter);
 
-app.use(errors());
-
 app.use(notFoundHandler);
+app.use(errors());
 app.use(errorHandler);
 
 const bootstrap = async () => {
