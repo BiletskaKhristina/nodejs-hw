@@ -16,16 +16,18 @@
   "keywords": [],
   "author": "Khrystyna Biletska <khrista.biletcka7@gmail.com>",
   "license": "ISC",
-
   "bugs": {
     "url": "https://github.com/BiletskaKhristina/nodejs-hw/issues"
   },
   "homepage": "https://github.com/BiletskaKhristina/nodejs-hw#readme",
   "dependencies": {
+    "celebrate": "^15.0.3",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "globals": "^17.11.0",
+    "http-errors": "^2.0.1",
+    "mongoose": "^9.9.2",
     "pino-http": "^11.0.0",
     "pino-pretty": "^13.1.3"
   },
